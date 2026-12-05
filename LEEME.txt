@@ -1,0 +1,14 @@
+NUVIO · web oficial (HTML/CSS/JS, sin dependencias)
+
+Abrir: extrae el zip con "Extraer todo..." y haz doble clic en index.html.
+(Si hay que verla sin carpetas: nuvio-un-solo-archivo.html.)
+
+DESCARGAS Y VERSIONES -> automáticas desde GitHub Releases (Nuvio-lang/nuvio-releases)
+  Configuración en js/config.js. Detalles y convención de publicación: docs/ACTUALIZACIONES.md
+  Esta web NO actualiza la app de Windows; solo muestra versiones y ofrece la descarga.
+
+PENDIENTE
+  1. windows          solo si has confirmado la compatibilidad
+  2. privacyUrl / termsUrl   se muestran cuando existan
+  3. screenshots      sustituir las ilustraciones por capturas reales (assets/ + config.js)
+  4. index.html       añadir <link rel="canonical"> y og:image con el dominio final

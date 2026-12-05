@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nuvio · Un asistente inteligente para tu escritorio de Windows</title>
+<meta name="description" content="Nuvio es un asistente inteligente que vive en tu escritorio de Windows, te ayuda con tus tareas y hace que tu computadora se sienta más personal.">
+<meta name="theme-color" content="#07080B">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Nuvio · Tu computadora. Una nueva forma de interactuar">
+<meta property="og:description" content="Un asistente inteligente diseñado para acompañarte en tu escritorio.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2307080B'/%3E%3Cellipse cx='22' cy='32' rx='6' ry='10' fill='%2380D0F0'/%3E%3Cellipse cx='42' cy='32' rx='6' ry='10' fill='%2380D0F0'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/styles.css">
+<script>document.documentElement.className="js"</script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 16v-5a6 6 0 0 1 12 0v5l1.5 2h-15L6 16zM10 20.5a2 2 0 0 0 4 0"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="2.4" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M8.5 12.5 11 15l4.8-5.6"/></symbol>
+    <symbol id="i-music" viewBox="0 0 24 24"><circle cx="8" cy="17" r="3.2"/><path d="M11.2 17V6l7.5 2v4"/></symbol>
+    <symbol id="i-monitor" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="10.5" rx="1.5"/><path d="M12 15.5V19M8 19h8"/></symbol>
+    <symbol id="i-chip" viewBox="0 0 24 24"><rect x="7" y="7" width="10" height="10" rx="1.5"/><path d="M10 4v3M14 4v3M10 17v3M14 17v3M4 10h3M4 14h3M17 10h3M17 14h3"/></symbol>
+    <symbol id="i-voice" viewBox="0 0 24 24"><rect x="9" y="4" width="6" height="10" rx="3"/><path d="M6 11.5a6 6 0 0 0 12 0M12 17.5V20"/></symbol>
+  </defs>
+</svg>
+
+<a class="skip" href="#inicio">Saltar al contenido</a>
+
+<header class="nav" id="nav">
+  <div class="nav-in">
+    <a class="brand" href="#inicio" aria-label="Nuvio, inicio">
+      <span class="brand-eyes" data-eyes data-scale="0.2" aria-hidden="true"></span>
+      <span>Nuvio</span>
+    </a>
+    <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><span></span><span></span></button>
+    <nav class="menu" id="menu" aria-label="Principal">
+      <a href="#inicio">Inicio</a>
+      <a href="#caracteristicas">Características</a>
+      <a href="#descubrir">Descubrir</a>
+      <a href="#descargar" class="menu-cta">Descargar</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- PORTADA -->
+  <section class="hero" id="inicio">
+    <div class="island" aria-hidden="true">
+      <div class="glow"></div>
+      <div data-eyes data-scale="1" data-wake data-follow class="eyes-hero"></div>
+    </div>
+    <h1>Tu computadora.<br><span class="soft">Una nueva forma de interactuar.</span></h1>
+    <p class="lead">Nuvio es un asistente inteligente diseñado para acompañarte en tu escritorio, ayudarte con tus tareas y hacer que tu computadora se sienta más personal.</p>
+    <div class="actions">
+      <a class="btn primary" id="hero-dl" href="#descargar">Descargar Nuvio</a>
+      <a class="btn ghost" href="#descubrir">Descubrir Nuvio</a>
+    </div>
+  </section>
+
+  <!-- CARACTERÍSTICAS -->
+  <section class="sec" id="caracteristicas">
+    <div class="wrap">
+      <h2 class="rv">Hace de tu escritorio un lugar vivo.</h2>
+      <p class="sub rv">Todo lo que Nuvio hace hoy, sin letra pequeña.</p>
+      <div class="grid">
+        <article class="card wide rv">
+          <div class="vis vis-voice" aria-hidden="true"><span data-eyes data-scale="0.7" data-expr="sonrisa"></span></div>
+          <svg class="ic"><use href="#i-voice"/></svg>
+          <h3>Asistente inteligente</h3>
+          <p>Háblale y te responde. Sus ojos muestran cuándo escucha, cuándo trabaja y cuándo habla.</p>
+        </article>
+        <article class="card rv">
+          <div class="vis vis-notif" aria-hidden="true"><i></i><b></b><b class="s"></b></div>
+          <svg class="ic"><use href="#i-bell"/></svg>
+          <h3>Notificaciones</h3>
+          <p>Lee en la isla tus avisos de WhatsApp o correo. Un clic abre la app donde llegaron.</p>
+        </article>
+        <article class="card rv">
+          <div class="vis vis-focus" aria-hidden="true"><svg viewBox="0 0 80 80"><circle cx="40" cy="40" r="30" class="t"/><circle cx="40" cy="40" r="30" class="p" pathLength="100"/></svg></div>
+          <svg class="ic"><use href="#i-target"/></svg>
+          <h3>Enfoque</h3>
+          <p>Sesiones de concentración con una meta diaria. Los ojos te acompañan mientras el tiempo corre.</p>
+        </article>
+        <article class="card rv">
+          <div class="vis vis-habits" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i></div>
+          <svg class="ic"><use href="#i-check"/></svg>
+          <h3>Hábitos</h3>
+          <p>Marca tus rutinas del día, revisa tu semana y controla el agua que bebes.</p>
+        </article>
+        <article class="card rv">
+          <div class="vis vis-music" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+          <svg class="ic"><use href="#i-music"/></svg>
+          <h3>Música</h3>
+          <p>Portada, canción y controles de Spotify o YouTube Music, dentro de la isla.</p>
+        </article>
+        <article class="card rv">
+          <div class="vis vis-sys" aria-hidden="true"><i style="--w:72%"></i><i style="--w:46%"></i><i style="--w:60%"></i></div>
+          <svg class="ic"><use href="#i-monitor"/></svg>
+          <h3>Windows y juegos</h3>
+          <p>Al abrir un juego, Nuvio muestra CPU, RAM, GPU y FPS en tiempo real.</p>
+        </article>
+        <article class="card wide rv">
+          <div class="vis vis-ram" aria-hidden="true"><i></i></div>
+          <svg class="ic"><use href="#i-chip"/></svg>
+          <h3>Límite de RAM</h3>
+          <p>Tú decides cuánta memoria usa Nuvio. Si la bajas, apaga herramientas por prioridad para respetarla.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- DESCUBRIR -->
+  <section class="sec" id="descubrir">
+    <div class="wrap">
+      <h2 class="rv">Dos ojos. Muchos estados de ánimo.</h2>
+      <p class="sub rv">Nuvio no necesita una ventana para hacerse entender. Cambia la expresión y míralo reaccionar.</p>
+      <div class="stage rv">
+        <div class="island island-lg" aria-hidden="true"><div class="glow"></div><div id="demo-eyes" data-eyes data-scale="1.15" data-follow></div></div>
+        <div class="seg" role="group" aria-label="Expresión de Nuvio" id="expr">
+          <button type="button" data-expr="reposo" aria-pressed="true">Reposo</button>
+          <button type="button" data-expr="sonrisa" aria-pressed="false">Sonrisa</button>
+          <button type="button" data-expr="sorpresa" aria-pressed="false">Sorpresa</button>
+          <button type="button" data-expr="concentracion" aria-pressed="false">Concentración</button>
+        </div>
+      </div>
+      <div class="shots" id="shots" aria-label="Capturas de Nuvio en Windows"></div>
+    </div>
+  </section>
+
+  <!-- DESCARGA -->
+  <section class="sec" id="descargar">
+    <div class="wrap narrow">
+      <div class="dl rv">
+        <span class="dl-eyes" data-eyes data-scale="0.5" aria-hidden="true"></span>
+        <h2>Nuvio para Windows</h2>
+        <dl class="facts" id="facts"></dl>
+        <div id="dl-action"></div>
+        <p class="note" id="dl-note" role="status" aria-live="polite"></p>
+        <div class="dl-extra" id="dl-extra"></div>
+      </div>
+
+      <div class="rel rv" id="rel" hidden>
+        <h3>Novedades</h3>
+        <div id="rel-latest"></div>
+        <details id="rel-hist"><summary>Historial de versiones</summary><div id="rel-list"></div></details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div>
+      <a class="brand" href="#inicio" aria-label="Nuvio, inicio"><span class="brand-eyes" data-eyes data-scale="0.2" aria-hidden="true"></span><span>Nuvio</span></a>
+      <p class="foot-p">Un asistente inteligente que vive en tu escritorio.</p>
+    </div>
+    <nav class="foot-links" id="foot-links" aria-label="Enlaces"></nav>
+  </div>
+  <p class="copy wrap">© <span id="year">2026</span> Nuvio. Todos los derechos reservados.</p>
+</footer>
+
+<script src="js/config.js"></script>
+<script src="js/releases.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
