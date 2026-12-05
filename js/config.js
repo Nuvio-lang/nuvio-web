@@ -9,7 +9,7 @@ window.NUVIO_CONFIG = {
   // Repositorio oficial de releases (público). Formato "usuario/repositorio".
   // La web consulta la API pública de GitHub (sin tokens) y muestra versión, fecha,
   // novedades, historial e instalador. Solo informa en la web: no actualiza la app de Windows.
-  githubRepo: "Nuvio-lang/nuvio-releases",
+  githubRepo: "Nuvio-lang/-nuvio-releases",
   // Expresión regular del archivo instalador dentro de cada Release.
   installerPattern: "\\.(exe|msi)$",
 
